@@ -1,5 +1,5 @@
 # Technitium Blocklist Aggregator
-# Update: 2026-11-21 12:04:35
+# Update: 2026-11-22 12:15:37
 # Total Unique Domains: 392701
 
 0-105.com
