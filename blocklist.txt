@@ -1,6 +1,6 @@
 # Technitium Blocklist Aggregator
-# Update: 2026-12-09 17:36:39
-# Total Unique Domains: 393767
+# Update: 2026-12-10 19:12:26
+# Total Unique Domains: 393771
 
 0-105.com
 0-9-8-7-6-5-4-3-2-1-0.live
@@ -378060,12 +378060,15 @@ sportfiskepryl.voetbalshop.it.com
 sportfiskeprylar-sale.shop
 sportfiskeprylar.finestore-ro.com
 sportfiskeprylar.shop
+sportisimo-store.shop
 sportisimo.annacorinet.sbs
 sportisimo.click
 sportisimo.ddeichmann-de.com
 sportisimo.flyingtiger-dk.shop
 sportisimo.hoferrat.sbs
 sportisimo.iiifinestore-rocccc.sbs
+sportisimo.jyssk.sbs
+sportisimo.jyssk.shop
 sportisimo.manorswiss.sbs
 sportisimo.mrwonderful-esvasfafs.sbs
 sportisimo.outlcsale.com
@@ -378082,6 +378085,7 @@ sportisimooutletssk.shop
 sportisimos-cz.shop
 sportisimoshop.com
 sportisimoskonline.shop
+sportisimostore.shop
 sportisimotop-cz.shop
 sportmovementcentre.com
 sportoutletsonlinesk.com
